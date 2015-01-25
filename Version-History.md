@@ -18,7 +18,7 @@ Changes in this release:
 * Added support for doubled word detection and removal.  However, due to the way Visual Studio breaks up spans of text for interactive spell checking, it will only be able to detect doubled words if they appear on the same line.  Doubled words that span line breaks cannot be detected.
 * Added support for disabling spell checking for files by filename extension.  Added a [[new configuration option|General Settings]] to the configuration dialog to allow setting the list of excluded extensions.
 * Added a [[new configuration option|Default Language and User Dictionary]] to ignore words containing certain character classes (non-Latin or non-ASCII).  This provides a simplistic way of ignoring some words in mixed language files.  It works best for spell checking English text in files that also contain Cyrillic or Asian text.
-* Added a [C# Options] configuration category used to disable spell checking of various C# source code elements.
+* Added a [[C# Options]] configuration category used to disable spell checking of various C# source code elements.
 * Merged changes from David Ruhmann to ignore Doxygen tags (escaped words) and enhance the word breaking code.
 * Updated the package icon and images with new ones supplied by David Ruhmann.
 
