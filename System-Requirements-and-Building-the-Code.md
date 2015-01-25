@@ -3,7 +3,6 @@ Welcome to the **EWSoftware Visual Studio Spell Checker** project developer Wiki
 - [System Requirements](#system-requirements)
 - [Folder Layout](#folder-layout)
 - [Building and Debugging the Projects](#building-and-debugging-the-projects)
-- [Making a Donation](#making-a-donation)
 
 ## System Requirements
 In order to build the Visual Studio Spell Checker projects you will need the following tools:
