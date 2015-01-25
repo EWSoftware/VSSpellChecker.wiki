@@ -1,7 +1,7 @@
 To set the spelling tag underline color, select **Tools | Options | Environment | Fonts and Colors** and select the **Spelling Error** display item.  The default color is magenta.  All other spell checker options are found in the configuration dialog box that appears when you select **Tools | Spell Checker | Edit Configuration**.  They are divided into several categories described below.
 
 * [[General Settings]]
-* [[Default Language/User Dictionary]]
+* [[Default Language and User Dictionary]]
 * [[Ignored Words]]
 * [[XML Files]]
 * [[C# Options]]
