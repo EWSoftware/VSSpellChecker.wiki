@@ -1,4 +1,3 @@
-* [Introduction and Features](https://github.com/EWSoftware/VSSpellChecker)
 * [[System Requirements and Building the Code]]
 * [[Contributing]]
 * [[Installation Instructions and Usage Notes]]
