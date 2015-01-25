@@ -30,16 +30,3 @@ In order to debug the project:
 * For the **Start Action** option, set it to **Start external program**, click the "..." button after the text box, navigate to the installation folder for your version of Visual Studio and select the *devenv.exe* file in that folder (i.e. *C:\Program Files (x86)\Microsoft Visual Studio 12.0\Common7\IDE\devenv.exe*).
 * For the **Command line arguments** option, enter the value `/rootsuffix Exp`.
 * When you run the project, it should start a new instance of Visual Studio using the experimental instance settings.
-
-## Making a Donation
-If you would like to support this project, you can make a donation of any amount you like by clicking on the
-PayPal donation button below. If you would prefer to donate via check or money order (USD), please send me an
-e-mail at Eric@EWoodruff.us and I will reply with my mailing address.
-
-[![Make donations with PayPal - It's fast, free and secure!](http://ewsoftware.github.io/SHFB/media/PayPal.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=29KUXTJR48CRE)
-
-The above method of donating is secure. PayPal guarantees your privacy and security. I never receive details
-of your payment other than the amount, your name, e-mail address, and any optionally entered information.
-
-Thanks to those of you that have made a donation. It is much appreciated!
-
