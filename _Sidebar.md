@@ -1,3 +1,4 @@
+* [[Home]]
 * [[System Requirements and Building the Code]]
 * [[Contributing]]
 * [[Installation Instructions and Usage Notes]]
