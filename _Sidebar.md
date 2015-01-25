@@ -1,2 +1,13 @@
 * [[Home]]
 * [[Contributing]]
+* [[Installation Instructions and Usage Notes]]
+* [[Configuration Options]]
+  * [[General Settings]]
+  * [[Default Language/User Dictionary]]
+  * [[Ignored Words]]
+  * [[XML Files]]
+  * [[C# Options]]
+* [[Adding Custom Dictionaries]]
+* [[Known Issues]]
+* [[Version History]]
+
