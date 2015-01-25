@@ -3,7 +3,7 @@
 * [[Installation Instructions and Usage Notes]]
 * [[Configuration Options]]
   * [[General Settings]]
-  * [[Default Language/User Dictionary]]
+  * [[Default Language and User Dictionary]]
   * [[Ignored Words]]
   * [[XML Files]]
   * [[C# Options]]
