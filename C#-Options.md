@@ -6,5 +6,3 @@ This category contains several options that let you fine tune how C# source code
 * **Ignore quadruple slash single line comments (//// ...)** - This option is useful for ignoring commented out code using the method recommended by StyleCop so that it does not produce style warnings.
 * **Ignore normal string literals ("...")** - This is useful for ignoring string literals in code if you use resource files for localized text.  In such cases, the string literals are usually not valid words and enabling this option prevents the resource keys from showing up as spelling errors.
 * **Ignore verbatim string literals (@"...")** - Verbatim string literals typically contain such things as filenames or multi-line text that is not usually considered text that needs to be spell checked.  Enabling this option prevents their content from being checked for spelling errors.
-
-**NOTE:**  If you change any of the options in this category, any open editors will need to be closed and reopened for the new settings to take effect.

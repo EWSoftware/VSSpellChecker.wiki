@@ -15,7 +15,7 @@ This package can also be installed from within Visual Studio from the [Visual St
 Once installed, you will find a new **Spell Checker** option on the **Tools** menu.  Unless other packages have been installed that alter its position, it will be the fourth option from the bottom between the **External Tools** and the **Import and Export Settings** options.  The submenu contains two options:
 
 * **Spell Check Current Document** - This opens the interactive spell checker tool window described below.
-* **Edit Configuration** - This opens the [[configuration dialog box|Configuration Options]] which lets you adjust the spell checker settings.
+* **Edit Global Configuration** - This opens the [[configuration editor|Configuration Options]] which lets you adjust the global spell checker settings.
 
 ## Spell Check As You Type
 In text editor windows, misspellings are highlighted by underlining them with a squiggly line.  Place the mouse over the word and click the down arrow on the smart tag to see the available options.  Alternately, you can place the cursor anywhere in the word and press **Ctrl+.** to show the smart tag options.
@@ -31,6 +31,7 @@ Selecting **Tools | Spell Checker | Spell Check Current Document** opens the int
 **NOTE:** If the misspelling is within a collapsed section, the word will not be visible.  To make it visible, click on the editor window's tab to select it and then expand the section containing the cursor.  When you click on the spell checker tool window, it will reposition to the word and highlight it as usual.
 
 The misspelled word is shown at the top of the tool window and any suggested replacements are shown in the list box on the left side.  The following options are available:
+
 * **Replace** - Replace the current misspelled word with the selected suggestion.  Double clicking a suggestion in the list will also cause the misspelled word to be replaced with the double clicked word.
 * **Replace All** - Replace all occurrences of the misspelled word with the selected suggestion.  Holding down the **Ctrl** key when double clicking a suggestion in the list will also cause all occurrences of the misspelled word to be replaced with the double clicked word.
 * **Ignore Once** - This option allows you to ignore the given instance of the misspelled word in the current file at the current location.  All other misspellings of the same word will still be flagged.  The given instance will be ignored as long as the file remains open.  If closed and reopened, it will be flagged again.

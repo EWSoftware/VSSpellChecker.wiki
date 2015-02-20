@@ -3,7 +3,6 @@ In order to build the Visual Studio Spell Checker projects you will need the fol
 
 * Visual Studio 2010 SP1 or later (Required to build the C# projects for the extension)
 * Visual Studio SDK for your version of Visual Studio (Required for VSPackage development)
-* VSPackage Builder Extension (Required by the VSPackage project, VS 2010 only.  I am planning on removing this requirement soon.)
 * NuGet Package Manager Extension (Required to download the NuGet packages used by the main project)
 
 ## Folder Layout

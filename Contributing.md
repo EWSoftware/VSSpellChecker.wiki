@@ -1,7 +1,7 @@
 ## Issues
-If you don't feel like working on the code yourself, [filing an issue](https://github.com/EWSoftware/VSSpellChecker/issues) and letting me handle the change is fine.
-You don't need to file an issue for trivial changes (i.e. typos, minor fixes, etc.).  Just send a pull request
-if it's small.
+If you don't feel like working on the code yourself, [filing an issue](https://github.com/EWSoftware/VSSpellChecker/issues)
+and letting me handle the change is fine.  You don't need to file an issue for trivial changes (i.e. typos, minor
+fixes, etc.).  Just send a pull request if it's small.
 
 If an issue is complex, adds or removes functionality, changes existing behavior, etc. consider filing an issue
 and giving me time to respond before sending a corresponding pull request.  If you want to work on the issue,

@@ -28,13 +28,16 @@ can be configured.  Configurable options include:
   * Exclude files from spell checking by filename extension.
   * Specify a list of XML elements in which the content should be ignored when spell checking XML files.
   * Specify a list of XML attributes for which the value should be spell checked when spell checking XML files.
+  * Specify additional folders to search for dictionaries.
+  * Determine localized resource file language from the filename
+  * Configurations can be specified at any level (solution, project, folder, or file).  Options can be inherited or overridden.
 
 ## Making a Donation
 If you would like to support this project, you can make a donation of any amount you like by clicking on the
 PayPal donation button below. If you would prefer to donate via check or money order (USD), please send me an
 e-mail at Eric@EWoodruff.us and I will reply with my mailing address.
 
-[![Make donations with PayPal - It's fast, free and secure!](http://ewsoftware.github.io/SHFB/media/PayPal.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=29KUXTJR48CRE)
+[![Make donations with PayPal - It's fast, free and secure!](PayPal.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=29KUXTJR48CRE)
 
 The above method of donating is secure. PayPal guarantees your privacy and security. I never receive details
 of your payment other than the amount, your name, e-mail address, and any optionally entered information.
