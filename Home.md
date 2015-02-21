@@ -37,7 +37,7 @@ If you would like to support this project, you can make a donation of any amount
 PayPal donation button below. If you would prefer to donate via check or money order (USD), please send me an
 e-mail at Eric@EWoodruff.us and I will reply with my mailing address.
 
-[![Make donations with PayPal - It's fast, free and secure!](PayPal.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=29KUXTJR48CRE)
+[![Make donations with PayPal - It's fast, free and secure!](http://ewsoftware.github.io/SHFB/media/PayPal.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=29KUXTJR48CRE)
 
 The above method of donating is secure. PayPal guarantees your privacy and security. I never receive details
 of your payment other than the amount, your name, e-mail address, and any optionally entered information.
