@@ -7,7 +7,7 @@ download the dictionaries for the languages you need.  Dictionaries for OpenOffi
 supported.
 * If the downloaded file has a *.oxt* extension, rename it to have a *.zip* extension.
 * Extract the content of the file and locate the *.aff* and *.dic* dictionary files.
-* To make the dictionaries available to all solutions and project, the *.aff* and *.dic* file pairs will need to
+* To make the dictionaries available to all solutions and projects, the *.aff* and *.dic* file pairs will need to
 be copied into the local application data folder which equates to one of the following folders based on your
 operating system:
   * Windows Vista or later: *%LOCALAPPDATA%\EWSoftware\Visual Studio Spell Checker*
