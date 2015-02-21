@@ -1,5 +1,5 @@
 Configuration files are used to store the spell checker settings.  There is one global configuration that
-contains the default settings.  Spell checker configurations files can also be created within solutions at the
+contains the default settings.  Spell checker configuration files can also be created within solutions at the
 solution, project, folder, and file level.  This allows you to define different settings at each level while
 inheriting the options that are not changed from higher level configurations.
 
