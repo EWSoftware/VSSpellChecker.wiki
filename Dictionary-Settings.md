@@ -1,6 +1,6 @@
 ## Additional Dictionary Folders
 This option lets you define a set of additional folders to search for dictionary files.  Enter the name of a
-folder or click the **...** button to select a folder.  Relative paths are considered to be relative to the
+folder or click the "**...**" button to select a folder.  Relative paths are considered to be relative to the
 configuration file's location.  For the global configuration, the paths should always be fully qualified.  For
 solution, project, folder, and file-specific settings files, the folders should typically be relative so that if
 the solution or project moves, the dictionary files can still be found.  You are prompted when adding a folder if
