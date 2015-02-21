@@ -22,7 +22,7 @@ This option defines the default language to use for spell checking.  The package
 dictionary.  [[Custom dictionaries|Adding Custom Dictionaries]] can also be added and will be selectable here
 once installed.
 
-## Determine Localized Resource File Language from Filename
+## Determine Localized Resource File Language from the Filename
 This option allows you to specify whether or not to determine the dictionary language for localized resource
 files based on their filename.  For example, if the file _LocalizedForm.de-DE.resx_ is opened in the XML file
 editor, the German language dictionary will be selected and used automatically if available regardless of the
