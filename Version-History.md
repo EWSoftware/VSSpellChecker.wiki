@@ -1,6 +1,6 @@
 This topic describes the various changes made to the Visual Studio Spell Checker over the life of the project.
 
-## Version 2015.2.19.0
+## Version 2015.2.21.0
 This release contains a significant change in the way the spell checker configuration options are handled.  There
 is one global configuration as before.  However, spell checker configurations can now be created within solutions
 at the solution, project, folder, and file level.  This allows you to define different settings at each level while
