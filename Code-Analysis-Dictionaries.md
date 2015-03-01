@@ -21,8 +21,8 @@ Below is an example of a code analysis dictionary file with the extra attributes
        see http://msdn.microsoft.com/en-us/library/bb514188.aspx -->
   <Words>
     <Unrecognized>
-      <!-- SpellingAlternates is a comma-separated list of alternate spellings to
-           offer as suggestions -->
+      <!-- SpellingAlternates is a comma-separated list of alternate spellings
+           to offer as suggestions -->
       <Word SpellingAlternates="additional, other">another</Word>
     </Unrecognized>
     <Recognized>
@@ -49,8 +49,8 @@ Below is an example of a code analysis dictionary file with the extra attributes
       <Term PreferredAlternate="Elements">Nuogui</Term>
     </Deprecated>
     <Compound>
-      <!-- The compound alternate is offered as the suggested replacement with spaces
-           inserted after each capital letter. -->
+      <!-- The compound alternate is offered as the suggested replacement with
+           spaces inserted after each capital letter. -->
       <Term CompoundAlternate="BigBox">bigbox</Term>
     </Compound>
   </Words>
