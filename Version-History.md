@@ -1,12 +1,20 @@
 This topic describes the various changes made to the Visual Studio Spell Checker over the life of the project.
 
+## Version 2015.3.1.0
+Changes in this release:
+
+* Fixed some theme and font size issues.
+* Fixed the C# tagger so that it does not include the `region` keyword when spell checking the subsequent region description.
+* When using the tool window, if a misspelling occurs within a collapsed region, the collapsed region is now expanded to show the misspelling.
+* Added support for importing code analysis dictionary settings for use in spell checking.  The new [[Code Analysis Dictionaries]] category options control how they are used.
+
 ## Version 2015.2.21.0
 This release contains a significant change in the way the spell checker configuration options are handled.  There
 is one global configuration as before.  However, spell checker configurations can now be created within solutions
-at the solution, project, folder, and file level.  This allows you to define different settings at each level while
-inheriting the options that are not changed from higher level configurations.  A new configuration editor window is
-used to modify the global configuration settings and all configuration settings files within a solution.  See the
-[[Configuration Files]] topic for more information.
+at the solution, project, folder, and file level.  This allows you to define different settings at each level
+while inheriting the options that are not changed from higher level configurations.  A new configuration editor
+window is used to modify the global configuration settings and all configuration settings files within a
+solution.  See the [[Configuration Files]] topic for more information.
 
 Other changes in this release:
 
@@ -41,7 +49,7 @@ Changes in this release:
 * Added word breaking code to ignore .NET and C-style format string specifiers if so indicated by the associated configuration option.  Note that it is enabled by default on new installations to ignore them but if you have modified the configuration you will need to enable it manually in updated installations.
 * Added support for doubled word detection and removal.  However, due to the way Visual Studio breaks up spans of text for interactive spell checking, it will only be able to detect doubled words if they appear on the same line.  Doubled words that span line breaks cannot be detected.
 * Added support for disabling spell checking for files by filename extension.  Added a [[new configuration option|General Settings]] to the configuration dialog to allow setting the list of excluded extensions.
-* Added a [[new configuration option|Default Language and User Dictionary]] to ignore words containing certain character classes (non-Latin or non-ASCII).  This provides a simplistic way of ignoring some words in mixed language files.  It works best for spell checking English text in files that also contain Cyrillic or Asian text.
+* Added a [[new configuration option|General Settings]] to ignore words containing certain character classes (non-Latin or non-ASCII).  This provides a simplistic way of ignoring some words in mixed language files.  It works best for spell checking English text in files that also contain Cyrillic or Asian text.
 * Added a [[C# Options]] configuration category used to disable spell checking of various C# source code elements.
 * Merged changes from David Ruhmann to ignore Doxygen tags (escaped words) and enhance the word breaking code.
 * Updated the package icon and images with new ones supplied by David Ruhmann.
