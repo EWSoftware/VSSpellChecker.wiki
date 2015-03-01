@@ -7,7 +7,7 @@ This category lets you indicate whether or not to import code analysis dictionar
 * **Treat casing exceptions as ignored words** - This option is disabled by default.  If enabled, casing exceptions in the dictionary will be treated as ignored words.  Typically, casing exceptions are in all uppercase or camel case.  Camel cased words are always ignored.  All uppercase words are ignored if the *Ignore words in all uppercase* option in the *General Settings* category is enabled.  This option may be of use if that option is disabled so that acronyms in all uppercase within this category are not spell checked.
 * **Recognized Word Handling** - This option controls how recognized words in the dictionary are treated.  The available options are:
   * **None** - Recognized words are not imported and are spell checked in the normal manner.
-  * **Treat all as ignored words** - Recognized words are treated as ignored words and will not be offered as suggested replacements for misspelled words.
+  * **Treat all as ignored words** - Recognized words are treated as ignored words and will not be offered as suggested replacements for misspelled words.  This is the default setting.
   * **Add all to dictionary** - Recognized words are added to the dictionary and will be offered as suggested replacements for misspelled words.
   * **Spelling attribute determines usage** - An optional `Spelling` attribute on each `Word` element determines how each recognized word is handled.  If set to `Add`, the word is added to the dictionary.  If set to `Ignore`, the word is treated as an ignored word.  If set to `None`, any other value, or is omitted, the word is not imported and will be spell checked in the normal manner.
 
