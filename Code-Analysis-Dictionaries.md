@@ -23,7 +23,7 @@ Below is an example of a code analysis dictionary file with the extra attributes
     <Unrecognized>
       <!-- SpellingAlternates is a comma-separated list of alternate spellings
            to offer as suggestions -->
-      <Word SpellingAlternates="additional, other">another</Word>
+      <Word SpellingAlternates="literally, precisely">verbatim</Word>
     </Unrecognized>
     <Recognized>
       <!-- The Spelling attribute tells the spell checker how to treat the word:
