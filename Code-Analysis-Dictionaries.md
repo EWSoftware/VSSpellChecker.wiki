@@ -17,8 +17,8 @@ Below is an example of a code analysis dictionary file with the extra attributes
 
 ``` XML
 <Dictionary>
-  <!-- This is a Code Analysis dictionary used for Visual Studio Code Analysis
-       see http://msdn.microsoft.com/en-us/library/bb514188.aspx -->
+  <!-- This is a code analysis dictionary used for Visual Studio code analysis.
+       See http://msdn.microsoft.com/en-us/library/bb514188.aspx -->
   <Words>
     <Unrecognized>
       <!-- SpellingAlternates is a comma-separated list of alternate spellings
