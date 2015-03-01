@@ -45,7 +45,7 @@ Below is an example of a code analysis dictionary file with the extra attributes
     <Deprecated>
       <!-- The preferred alternate is offered as the suggested replacement -->
       <Term PreferredAlternate="yadda">blah</Term>
-      <Term PreferredAlternate="Elements">Nuogui</Term>
+      <Term PreferredAlternate="Elements">NuoGui</Term>
     </Deprecated>
     <Compound>
       <!-- The compound alternate is offered as the suggested replacement with
