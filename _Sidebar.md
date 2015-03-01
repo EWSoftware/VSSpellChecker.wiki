@@ -10,6 +10,7 @@
   * [[Ignored Words]]
   * [[Excluded Filename Extensions]]
   * [[XML Files]]
+  * [[Code Analysis Dictionaries]]
 * [[Adding Custom Dictionaries]]
 * [[Known Issues]]
 * [[Version History]]
