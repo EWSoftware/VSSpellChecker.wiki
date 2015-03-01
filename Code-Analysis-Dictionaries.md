@@ -31,9 +31,8 @@ Below is an example of a code analysis dictionary file with the extra attributes
            Ignore = Ignore word
            None/other value/attribute omitted = Not handled, pass through as a
            normal word -->
-      <Word Spelling="Add">Vabi</Word>
+      <Word Spelling="Add">yadda</Word>
       <Word Spelling="Ignore">Epg</Word>
-      <Word>EP</Word>
       <Word Spelling="Ignore">Mvp</Word>
       <Word>Gui</Word>
       <Word Spelling="Ignore">Mru</Word>
