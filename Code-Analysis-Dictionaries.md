@@ -54,6 +54,7 @@ Below is an example of a code analysis dictionary file with the extra attributes
     </Compound>
   </Words>
   <Acronyms>
+    <!-- These are treated as ignored words if the option is enabled -->
     <CasingExceptions>
       <Acronym>LCID</Acronym>
       <Acronym>UI</Acronym>
