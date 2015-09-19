@@ -3,7 +3,7 @@
 Welcome to the **Visual Studio Spell Checker** project.
 
 
-This project is a Visual Studio editor extension that checks the spelling of comments, strings, and plain text as you type or interactively with a tool window. It is based largely on the spell checker extension originally created by Noah Richards, Roman Golovin, and Michael Lehenbauer. This version has been extended as follows:
+This project is a Visual Studio editor extension that checks the spelling of comments, strings, and plain text as you type or interactively with a tool window. It can also spell check an entire solution, project, or selected items. It is based largely on the spell checker extension originally created by Noah Richards, Roman Golovin, and Michael Lehenbauer. This version has been extended as follows:
 &nbsp;<ul><li>
 It uses NHunSpell to perform the spell checking. As such, custom dictionaries can be added to spell check in different languages (OpenOffice versions 2, 3, and 4 dictionaries are supported).</li><li>
 Added the ability to spell check the inner text of XML elements as well as certain attribute values.</li><li>
@@ -11,11 +11,12 @@ Added support for replacing all occurrences of a misspelling via the smart tag c
 Added an Ignore Once option to the smart tag context menu to ignore a specific instance of a misspelled word.</li><li>
 Fixed up various issues to skip text that should not be spell checked and to break up text into words correctly when escape sequences are present in the text.</li><li>
 Added an interactive spell checking tool window to find and fix spelling errors in the current file.</li><li>
+Added a solution/project spell checking tool window that is capable of spell checking an entire solution, a single project, or any combination of items selected in the Solution Explorer window.</li><li>
 Several new spell checking options have been added and all of the spell checking options have been exposed and can be configured. Configurable options include:
 &nbsp;<ul><li>
 Specify one or more dictionary languages to use for spell checking. The package comes with several dictionaries for various languages.</li><li>
 Specify additional folders to search for custom dictionaries or user dictionaries.</li><li>
-Enable or disable spell checking as you type.</li><li>
+Enable or disable spell checking as you type and whether or not solutions, projects, folders, and/or files are included in solution/project spell checking operations.</li><li>
 Ignore words with digits.</li><li>
 Ignore words in all uppercase.</li><li>
 Ignore .NET and C-style format string specifiers.</li><li>
