@@ -23,6 +23,7 @@
 - [Defining Solution/Project Spell Check Classifiers](0ff35371-69b5-48dd-a062-037abe2469de)
 - [Known Issues](a9ff4ce1-0d6b-4376-8d32-02dae64e2075)
 - [Version History](548dc6d7-6d08-4006-82b3-d5830be96f04)
+  - [Version 2015.11.8.0](a3eaed0f-fcf3-4df8-8889-7073395601a5)
   - [Version 2015.9.19.0](ec4462c0-c063-4a9a-895b-8abad08877ae)
   - [Version 2015.8.15.0](d5b0b38e-0abb-45b2-943f-5628da441785)
   - [Version 2015.3.1.0](74c10bfa-832e-4f2a-bd70-1463c98c6f65)
