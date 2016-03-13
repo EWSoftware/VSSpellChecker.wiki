@@ -17,14 +17,13 @@ Several new spell checking options have been added and all of the spell checking
 Specify one or more dictionary languages to use for spell checking. The package comes with several dictionaries for various languages.</li><li>
 Specify additional folders to search for custom dictionaries or user dictionaries.</li><li>
 Enable or disable spell checking as you type and whether or not solutions, projects, folders, and/or files are included in solution/project spell checking operations.</li><li>
-Ignore words with digits.</li><li>
-Ignore words in all uppercase.</li><li>
+Ignore words with digits, in all uppercase, and/or mixed case.</li><li>
 Ignore .NET and C-style format string specifiers.</li><li>
 Ignore words that look like filenames and e-mail addresses.</li><li>
 Ignore words that look like XML elements in spell checked text.</li><li>
 Treat underscores as separators.</li><li>
 Various options for excluding specific elements of C# source code files from being spell checked.</li><li>
-Exclude files from spell checking by filename extension.</li><li>
+Exclude files from spell checking by filename wildcard pattern.</li><li>
 Specify a list of XML elements in which the content should be ignored when spell checking XML files.</li><li>
 Specify a list of XML attributes for which the value should be spell checked when spell checking XML files.</li><li>
 Determine localized resource file language from the filename</li><li>
