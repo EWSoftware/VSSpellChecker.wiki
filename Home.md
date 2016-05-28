@@ -12,6 +12,7 @@ Added an Ignore Once option to the smart tag context menu to ignore a specific i
 Fixed up various issues to skip text that should not be spell checked and to break up text into words correctly when escape sequences are present in the text.</li><li>
 Added an interactive spell checking tool window to find and fix spelling errors in the current file.</li><li>
 Added a solution/project spell checking tool window that is capable of spell checking an entire solution, a single project, or any combination of items selected in the Solution Explorer window.</li><li>
+An option is available to spell check any WPF text box within Visual Studio.</li><li>
 Several new spell checking options have been added and all of the spell checking options have been exposed and can be configured. Configurable options include:
 &nbsp;<ul><li>
 Specify one or more dictionary languages to use for spell checking. The package comes with several dictionaries for various languages.</li><li>
