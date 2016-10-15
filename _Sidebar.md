@@ -24,6 +24,7 @@
 - [Defining Solution/Project Spell Check Classifiers](0ff35371-69b5-48dd-a062-037abe2469de)
 - [Known Issues](a9ff4ce1-0d6b-4376-8d32-02dae64e2075)
 - [Version History](548dc6d7-6d08-4006-82b3-d5830be96f04)
+  - [Version 2016.10.15.0](d21e7d61-ad9b-4806-b759-bb82d3ce0333)
   - [Version 2016.7.28.0](849b4568-2e2c-47a0-8a13-cb2b7640314b)
   - [Version 2016.5.28.0](3f7ff8cc-5493-4f6d-a1f4-99f9e245f621)
   - [Version 2016.3.12.0](a81683de-f3ea-4698-847a-d87c3f1e8477)
