@@ -48,4 +48,4 @@ Thanks to those of you that have made a donation. It is much appreciated!
 
 
 #### Other Resources
-<a href="e339cac1-9783-4c2a-919f-88436c78fef8">Installation Instructions and Usage Notes</a><br /><a href="548dc6d7-6d08-4006-82b3-d5830be96f04">Version History</a><br /><a href="https://github.com/EWSoftware/VSSpellChecker/blob/master/LICENSE" title="License Agreement">License Agreement</a><br />
+<a href="e339cac1-9783-4c2a-919f-88436c78fef8">Installation Instructions and Usage Notes</a><br /><a href="548dc6d7-6d08-4006-82b3-d5830be96f04">Version History</a><br /><a href="https://github.com/EWSoftware/VSSpellChecker/blob/master/LICENSE">License Agreement</a><br />
