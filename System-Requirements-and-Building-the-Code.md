@@ -19,7 +19,7 @@ _.\Deployment_ - This folder contains the deployment resources (the installer an
 
 
 ## Building and Debugging the Projects
-To build the projects, open the solution file (_\*.sln_) found in the _Source\\_ folder and build it. You can also run the _MasterBuild.bat_ script from a command prompt to build the projects.
+To build the projects, open the solution file (_\*.sln_) for your version of Visual Studio found in the _Source\\_ folder and build it. You can also run the _MasterBuild.bat_ script from a command prompt to build the projects.
 
 In order to debug the projects:
 * Set the _VSSpellChecker_ project as the default project and then open its project properties.
