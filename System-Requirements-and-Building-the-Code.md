@@ -1,6 +1,5 @@
 * [System Requirements](#system-requirements)
 * [Folder Layout](#folder-layout)
-* [Running SHFB and the Sandcastle Tools with the Source Code Version](#running-shfb-and-the-sandcastle-tools-with-the-source-code-version)
 * [Building and Debugging the Projects](#building-and-debugging-the-projects)
 
 ## System Requirements
