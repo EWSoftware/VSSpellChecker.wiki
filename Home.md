@@ -3,9 +3,10 @@ Welcome to the **Visual Studio Spell Checker** project.
 This project is a Visual Studio editor extension that checks the spelling of comments, strings, and plain text
 as you type or interactively with a tool window. It can also spell check an entire solution, project, or
 selected items. It is based largely on the spell checker extension originally created by Noah Richards, Roman
-Golovin, and Michael Lehenbauer.  This version has been extended significantly.  See the
-[online documentation](https://ewsoftware.github.io/VSSpellChecker/html/027d2fbc-7bfb-4dc3-b4f5-85f95fcf7629.htm)
-for more details.
+Golovin, and Michael Lehenbauer.  This version has been extended significantly.
+
+See the [online documentation](https://ewsoftware.github.io/VSSpellChecker/html/027d2fbc-7bfb-4dc3-b4f5-85f95fcf7629.htm)
+ for more details.
 
 ## Making a Donation
 
