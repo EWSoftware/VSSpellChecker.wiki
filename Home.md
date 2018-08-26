@@ -31,6 +31,10 @@ Thanks to those of you that have made a donation. It is much appreciated!
 
 [License Agreement](https://github.com/EWSoftware/VSSpellChecker/blob/master/LICENSE)
 
+[Add Spell Checking for Third Party Content Types](https://ewsoftware.github.io/VSSpellChecker/html/df2a45c1-1996-46f6-9d33-e73f0fa1d88a.htm)
+
+[NuGet Package API Reference](https://ewsoftware.github.io/VSSpellChecker/html/e65c2751-130e-5bdb-8507-b19154eefebe.htm)
+
 [System Requirements and Building the Code](https://ewsoftware.github.io/VSSpellChecker/html/deeba4a0-5a5f-497c-a9c1-7dec64e9c2bf.htm)
 
 [Contributing](https://ewsoftware.github.io/VSSpellChecker/html/847a2b53-6583-4198-80ef-0e537346e4a3.htm)
