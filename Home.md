@@ -30,3 +30,7 @@ Thanks to those of you that have made a donation. It is much appreciated!
 [Version History](https://ewsoftware.github.io/VSSpellChecker/html/548dc6d7-6d08-4006-82b3-d5830be96f04.htm)
 
 [License Agreement](https://github.com/EWSoftware/VSSpellChecker/blob/master/LICENSE)
+
+[System Requirements and Building the Code](https://ewsoftware.github.io/VSSpellChecker/html/deeba4a0-5a5f-497c-a9c1-7dec64e9c2bf.htm)
+
+[Contributing](https://ewsoftware.github.io/VSSpellChecker/html/847a2b53-6583-4198-80ef-0e537346e4a3.htm)
