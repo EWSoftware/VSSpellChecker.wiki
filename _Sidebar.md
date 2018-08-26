@@ -1,3 +1,0 @@
-- [[Home]]
-- [System Requirements and Building the Code](https://ewsoftware.github.io/VSSpellChecker/html/deeba4a0-5a5f-497c-a9c1-7dec64e9c2bf.htm)
-- [Contributing](https://ewsoftware.github.io/VSSpellChecker/html/847a2b53-6583-4198-80ef-0e537346e4a3.htm)
