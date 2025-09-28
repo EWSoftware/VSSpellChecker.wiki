@@ -9,16 +9,9 @@ See the [online documentation](https://ewsoftware.github.io/VSSpellChecker/html/
  for more details.
 
 ## Making a Donation
+If you would like to support this project, you can make a donation of any amount you like by clicking on the PayPal donation button below.  Another option is to click the **Sponsor** button on the project home page to sponsor the project on GitHub with either a one-time or monthly amount.
 
-If you would like to support this project, you can make a donation of any amount you like by clicking on the
-PayPal donation button below. If you would prefer to donate via check or money order (USD), please send me an
-e-mail at Eric@EWoodruff.us and I will reply with my mailing address.
-
-
-[![Make donations with PayPal - It's fast, free and secure!](https://raw.githubusercontent.com/EWSoftware/VSSpellChecker/master/Docs/media/PayPal.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=29KUXTJR48CRE)
-
-The above method of donating is secure. PayPal guarantees your privacy and security. I never receive details of
-your payment other than the amount, your name, e-mail address, and any optionally entered information.
+[![Make donations with PayPal - It's fast, free and secure!](https://raw.githubusercontent.com/EWSoftware/VSSpellChecker/master/Docs/media/PayPal.gif)](https://www.paypal.com/donate/?hosted_button_id=29KUXTJR48CRE)
 
 Thanks to those of you that have made a donation. It is much appreciated!
 
